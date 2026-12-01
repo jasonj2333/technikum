@@ -1,0 +1,21 @@
+Smartfon ; Przenośne urządzenie do komunikacji, robienia zdjęć, korzystania z internetu i aplikacji
+Laptop ; Przenośny komputer przeznaczony do pracy, nauki i rozrywki
+Tablet ; Mobilne urządzenie z ekranem dotykowym do przeglądania internetu, czytania i korzystania z aplikacji
+Monitor ; Urządzenie wyświetlające obraz generowany przez komputer
+Klawiatura komputerowa ; Urządzenie wejściowe służące do wprowadzania tekstu i poleceń do komputera
+Mysz komputerowa ; Urządzenie wskazujące umożliwiające sterowanie kursorem na ekranie
+Drukarka laserowa ; Urządzenie drukujące dokumenty za pomocą tonera i światła lasera
+Skaner ; Urządzenie służące do przekształcania dokumentów i zdjęć papierowych na pliki cyfrowe
+Router Wi-Fi ; Urządzenie umożliwiające udostępnianie połączenia internetowego wielu urządzeniom
+Dysk SSD ; Nośnik danych wykorzystujący pamięć flash do szybkiego zapisywania i odczytywania plików
+Pendrive ; Przenośny nośnik pamięci flash podłączany do portu USB
+Aparat cyfrowy ; Urządzenie służące do wykonywania i zapisywania zdjęć oraz filmów
+Telewizor LED ; Urządzenie do odbioru i wyświetlania programów telewizyjnych oraz treści multimedialnych
+Słuchawki bezprzewodowe ; Urządzenie audio umożliwiające słuchanie dźwięku bez użycia przewodu
+Głośnik Bluetooth ; Przenośne urządzenie odtwarzające dźwięk przesyłany bezprzewodowo
+Konsola do gier ; Urządzenie przeznaczone do uruchamiania gier komputerowych i multimediów
+Smartwatch ; Inteligentny zegarek monitorujący aktywność i wyświetlający powiadomienia ze smartfona
+Kamera internetowa ; Kamera podłączana do komputera, wykorzystywana do wideorozmów i nagrywania obrazu
+Powerbank ; Przenośny akumulator służący do ładowania urządzeń mobilnych
+Czytnik e-booków ; Urządzenie z ekranem przystosowanym do wygodnego czytania książek elektronicznych
+Telewizor OLED ; Urządzenie do odbioru i wyświetlania programów telewizyjnych oraz treści multimedialnych
