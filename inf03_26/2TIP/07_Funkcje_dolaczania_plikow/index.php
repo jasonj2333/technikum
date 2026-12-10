@@ -7,6 +7,7 @@
 </head>
 <body>
     <?php include_once "layout/header.php"; ?>
+    <?php include "layout/reklama.php"; ?>
     <main>
         <h2>Artykuły</h2>
         <?php 
@@ -20,6 +21,7 @@
         ?>
 
     </main>
+    <?php include "layout/reklama.php"; ?>
     <?php include_once "layout/footer.php"; ?>
 </body>
 </html>
