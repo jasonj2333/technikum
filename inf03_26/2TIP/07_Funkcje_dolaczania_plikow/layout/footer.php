@@ -1,3 +1,3 @@
     <footer>
-        <p>Stronę wykonał: Jasonj | &copy; Jasonj</p>
+        <p>Stronę wykonał: Jasonj | &copy; Jasonj123</p>
     </footer>

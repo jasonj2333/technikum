@@ -9,15 +9,16 @@
     <?php include_once "layout/header.php"; ?>
     <main>
         <h2>Artykuły</h2>
-        <article>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde eum molestias ea est esse inventore nemo facere iste nostrum placeat sit dolore ullam, aspernatur sint dignissimos et, labore consectetur deleniti.
-        </article>
-        <article>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde eum molestias ea est esse inventore nemo facere iste nostrum placeat sit dolore ullam, aspernatur sint dignissimos et, labore consectetur deleniti.
-        </article>
-        <article>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde eum molestias ea est esse inventore nemo facere iste nostrum placeat sit dolore ullam, aspernatur sint dignissimos et, labore consectetur deleniti.
-        </article>
+        <?php 
+            require_once "tools/dbase.php";
+            foreach($artykuly as $index=>$artykul){
+                echo "<article>";
+                echo tnij($artykul, 100);
+                echo "<a href='artykul.php?id=$index'> >>> Czytaj więcej </a>";
+                echo "</article>";
+            }    
+        ?>
+
     </main>
     <?php include_once "layout/footer.php"; ?>
 </body>
