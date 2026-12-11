@@ -1,0 +1,3 @@
+Zosia Kowalska;matematyka;3
+Tomasz Antończyk;fizyka;1
+Zosia Kowalska;język polski;4
