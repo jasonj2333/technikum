@@ -1,0 +1,7 @@
+Wypakuj pliki startowe do katalogu na serwerze lokalnym (np. htdocs / www) i uporządkuj strukturę projektu według poniższych wytycznych:
+
+1. Podziel powtarzalne elementy strony: utwórz folder includes/ i przenieś do niego wspólny początek strony, zakończenie oraz komunikat o godzinach działania klubu. Połącz je z podstronami (index.php, gry.php, cennik.php), dobierając świadomie require lub include — zastanów się, co jest niezbędne do wyświetlenia strony, a co może być tylko dodatkową wstawką.
+
+2. Wydziel funkcję obliczającą koszt: załóż folder functions/ i stwórz w nim własną funkcję liczącą koszt wypożyczenia gier (10.00 zł za grę na dzień, z 10% rabatem od 5 dni wzwyż oraz obsługą wartości zerowych/ujemnych). Podłącz ją w cennik.php i użyj w tabeli zamiast liczenia „na sztywno” w pętli.
+
+3. Sprawdź wynik: przetestuj wszystkie podstrony w przeglądarce i upewnij się, że wygenerowany kod HTML ma poprawną strukturę oraz czytelne formatowanie cen.
